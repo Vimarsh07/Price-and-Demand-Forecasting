@@ -1,0 +1,31 @@
+
+---
+
+### `.gitignore`
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv
+venv/
+.envrc
+.DS_Store
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Models
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+dist/
+build/
+
+# VSCode
+.vscode/
